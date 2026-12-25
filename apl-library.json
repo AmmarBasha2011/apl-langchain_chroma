@@ -1,0 +1,20 @@
+{
+  "name": "langchain_chroma",
+  "package": "langchain-chroma",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_chroma للغة APL",
+  "description": "مكتبة langchain_chroma للغة APL. كلمات عربية للغة APL تلف حزمة langchain_chroma.",
+  "entry": "langchain_chroma_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-chroma"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_chroma"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_chroma"
+}
